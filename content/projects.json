@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "silent-studios",
+    "title": "Silent Studios",
+    "subtitle": "Interior / Editorial",
+    "year": "2024",
+    "coverImage": "/images/projects/silent-studios/cover.svg",
+    "heroImage": "/images/projects/silent-studios/hero.svg",
+    "description": "A study in quiet light and negative space across modernist interiors.",
+    "tags": ["interior", "editorial", "architecture"],
+    "credits": "Sony A6700 · 35mm",
+    "images": [
+      {
+        "src": "/images/projects/silent-studios/01.svg",
+        "alt": "Minimalist workspace with soft daylight and shadows.",
+        "layout": "full"
+      },
+      {
+        "src": "/images/projects/silent-studios/02.svg",
+        "alt": "Architectural detail of a concrete stairwell.",
+        "layout": "pair"
+      },
+      {
+        "src": "/images/projects/silent-studios/03.svg",
+        "alt": "Sunlit corridor with clean lines and pale surfaces.",
+        "layout": "pair"
+      },
+      {
+        "src": "/images/projects/silent-studios/04.svg",
+        "alt": "Wide interior with muted tones and a single chair.",
+        "layout": "full"
+      }
+    ]
+  },
+  {
+    "slug": "coastline-notes",
+    "title": "Coastline Notes",
+    "subtitle": "Outdoor / Editorial",
+    "year": "2023",
+    "coverImage": "/images/projects/coastline-notes/cover.svg",
+    "heroImage": "/images/projects/coastline-notes/hero.svg",
+    "description": "Wind, salt, and expansive horizons documented along the northern coast.",
+    "tags": ["outdoor", "landscape", "editorial"],
+    "credits": "Sony A6700 · 24-70mm",
+    "images": [
+      {
+        "src": "/images/projects/coastline-notes/01.svg",
+        "alt": "Rocky shoreline with waves rolling in.",
+        "layout": "full"
+      },
+      {
+        "src": "/images/projects/coastline-notes/02.svg",
+        "alt": "Portrait of figure facing the sea.",
+        "layout": "pair"
+      },
+      {
+        "src": "/images/projects/coastline-notes/03.svg",
+        "alt": "Distant cliff line under overcast sky.",
+        "layout": "pair"
+      },
+      {
+        "src": "/images/projects/coastline-notes/04.svg",
+        "alt": "Wide landscape with pale sand and soft light.",
+        "layout": "full"
+      }
+    ]
+  }
+]
